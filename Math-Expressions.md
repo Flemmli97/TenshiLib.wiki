@@ -21,8 +21,9 @@ random_integer|Random integer value between first and second value | randInt(1, 
 
 ## Conditionals
 
-Boolean operations are also supported with the common logical operators (`==, !=, <, <=, >, >=, &&, ||`).  
-Internally boolean evaluations are represented as 1 for true and 0 for false so trying to evaluate e.g. `5 == 5` returns `1`.
+Boolean operations are also supported with the common logical operators (`!, ==, !=, <, <=, >, >=, &&, ||`).  
+Internally boolean evaluations are represented as 1 for true and 0 for false so trying to evaluate e.g. `5 == 5` returns `1`.  
+Because of that while expressions such as `!5` is technically valid (returns 0) the result might not seem clear on first glance so this is not recommended. You can go ahead and confuse yourself though ^^
 
 You can run conditional expression using either the full ternary operator `condition ? then : else` or the single operator `condition ?: then`. Note that the single operator expands internally to `condition ? then : 0`!
 
