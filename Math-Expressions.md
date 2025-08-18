@@ -4,9 +4,9 @@ Aside from common operators `=-*/%^` it also supports following functions:
 
 | Name    | Description | Example |
 | -------- | ------- | ------- |
-sin|Sinus function. Note that x is in degrees unlike usually! | sin(x)
+sin|Sinus function. Unlike usual x is in degrees here! | sin(x)
 asin|Arcsinus function| asin(0x
-cos|Cosinus function. Note that x is in degrees unlike usually!  | cos(x)
+cos|Cosinus function. Unlike usual x is in degrees here!  | cos(x)
 acos|Arccosinus function | acos(x)
 tan|Tangens function | tan(x)
 atan|Arctangens function | atan(x)
