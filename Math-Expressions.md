@@ -4,11 +4,11 @@ Aside from common operators `=-*/%^` it also supports following functions:
 
 | Name    | Description | Example |
 | -------- | ------- | ------- |
-sin|Sinus function | sin(x)
-asin|Arcsinus function | asin(0x
-cos|Cosinus function | cos(0x
+sin|Sinus function. Note that x is in degrees unlike usually! | sin(x)
+asin|Arcsinus function| asin(0x
+cos|Cosinus function. Note that x is in degrees unlike usually!  | cos(x)
 acos|Arccosinus function | acos(x)
-tan|Tangens function | cos(x)
+tan|Tangens function | tan(x)
 atan|Arctangens function | atan(x)
 atan2|Arctangens function of 2 variables. Order is important| atan2(a, b)
 abs|Absolute value | abs(3), abs(-3)
